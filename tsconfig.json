@@ -1,0 +1,35 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // --- Module & Environment Settings ---
+    "module": "nodenext",
+    "target": "esnext",
+    "lib": ["esnext"], // Good practice to be explicit when target is esnext
+
+    // --- File Layout ---
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // --- Stricter Typechecking & Modern Practices ---
+    "strict": true,
+    "verbatimModuleSyntax": true, // KEEP this modern, stricter flag
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    
+    // --- Module Interop & Resolution ---
+    // "esModuleInterop": true, // REMOVED: Incompatible with verbatimModuleSyntax
+    "isolatedModules": true, // Ensures files can be transpiled independently
+    "resolveJsonModule": true, // Often useful in Node.js projects
+
+    // --- Other Outputs ---
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    
+    // --- Project Configuration ---
+    "skipLibCheck": true, // Skips type checking of declaration files in node_modules
+    "forceConsistentCasingInFileNames": true // Prevents case-sensitivity issues
+  },
+  "include": ["src/**/*"], // Explicitly include files in your source directory
+  "exclude": ["node_modules", "dist"] // Exclude build and dependency folders
+}

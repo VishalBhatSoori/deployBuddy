@@ -1,0 +1,49 @@
+{
+  "name": "deploybuddy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon -L dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VishalBhatSoori/deployBuddy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/VishalBhatSoori/deployBuddy/issues"
+  },
+  "homepage": "https://github.com/VishalBhatSoori/deployBuddy#readme",
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "aws-sdk": "^2.1692.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "redis": "^5.8.1",
+    "simple-git": "^3.28.0",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "dist"
+    ],
+    "ext": "js,json",
+    "ignore": [
+      "src",
+      "node_modules",
+      ".git",
+      ".vscode",
+      "package.json",
+      "package-lock.json",
+      "README.md"
+    ]
+  }
+}
